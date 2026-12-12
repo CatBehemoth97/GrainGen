@@ -1,0 +1,39 @@
+name: Windows tests
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  standalone:
+    runs-on: windows-2022
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          architecture: x64
+      - name: Fetch and verify Zig 0.13.0
+        shell: pwsh
+        run: |
+          $zip = Join-Path $env:RUNNER_TEMP zig.zip
+          Invoke-WebRequest 'https://ziglang.org/download/0.13.0/zig-windows-x86_64-0.13.0.zip' -OutFile $zip
+          if ((Get-FileHash $zip).Hash -ne 'd859994725ef9402381e557c60bb57497215682e355204d754ee3df75ee3c158') { throw 'Zig checksum mismatch' }
+          Expand-Archive -LiteralPath $zip -DestinationPath $env:RUNNER_TEMP
+      - name: Compile and install in a temporary directory
+        shell: pwsh
+        run: |
+          $zig = Join-Path $env:RUNNER_TEMP 'zig-windows-x86_64-0.13.0/zig.exe'
+          ./install.ps1 -Compiler $zig -EnginePython (Get-Command python).Source -Destination (Join-Path $env:RUNNER_TEMP 'Test installation/GrainGen')
+      - name: Test numerical engine, CAD export, previews and cohesive mesh
+        run: python -m unittest discover -s tests -v
+      - name: Run standalone example
+        run: python examples/standalone.py
+      - name: Package from tracked files
+        run: python tools/package_release.py

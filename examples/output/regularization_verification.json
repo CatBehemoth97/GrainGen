@@ -1,0 +1,528 @@
+{
+  "status": "passed",
+  "cases": [
+    {
+      "part": "Cube",
+      "method": "off",
+      "enabled": false,
+      "count": 20,
+      "min_edge": 0.013663775502079834,
+      "grains": 20,
+      "volume": 1000.0000000000001,
+      "solid": 8059,
+      "cohesive": 1156,
+      "initial": 5.13681e-11,
+      "critical": {
+        "label": 8133,
+        "rank": 1,
+        "increment": 5.136806e-11,
+        "type": "COH3D6"
+      }
+    },
+    {
+      "part": "Cube",
+      "method": "legacy",
+      "enabled": false,
+      "count": 20,
+      "min_edge": 0.0006160109267014279,
+      "grains": 20,
+      "volume": 999.9999999999998,
+      "solid": 8957,
+      "cohesive": 1246,
+      "initial": 2.50037e-12,
+      "critical": {
+        "label": 9063,
+        "rank": 1,
+        "increment": 2.500366e-12,
+        "type": "COH3D6"
+      }
+    },
+    {
+      "part": "Cube",
+      "method": "regularized",
+      "enabled": true,
+      "count": 20,
+      "min_edge": 0.12647337533818034,
+      "grains": 20,
+      "criteria": {
+        "mode": "Relative",
+        "edge": 10.0,
+        "area": 1.0,
+        "width": 5.0,
+        "aspect": 10.0,
+        "volume": 2.0,
+        "flatness": 5.0,
+        "passes": 3,
+        "repair": true
+      },
+      "before": {
+        "min_edge": 0.013663775502079834,
+        "min_area": 0.0008527903245318627,
+        "min_width": 0.025553799018983175,
+        "max_aspect": 16.82077244596785,
+        "unmeasured": 0,
+        "short_edges": 12,
+        "small_faces": 3,
+        "narrow_faces": 1,
+        "elongated_faces": 1,
+        "grains": 20,
+        "mean_shape": 0.8052908388348674
+      },
+      "after": {
+        "min_edge": 0.12647337533817962,
+        "min_area": 0.150763562913744,
+        "min_width": 0.3488694378882748,
+        "max_aspect": 8.681216333708374,
+        "unmeasured": 0,
+        "short_edges": 7,
+        "small_faces": 0,
+        "narrow_faces": 0,
+        "elongated_faces": 0,
+        "grains": 20,
+        "mean_shape": 0.8053561605486372
+      },
+      "cad_limits": {
+        "edge": 0.3684031498640386,
+        "area": 0.13572088082974532,
+        "width": 0.1842015749320193,
+        "aspect": 10.0
+      },
+      "collapses": 1,
+      "max_change": 0.7098741804794084,
+      "repair": "no_safe_change",
+      "residuals": {
+        "short_edges": 7,
+        "small_faces": 0,
+        "narrow_faces": 0,
+        "elongated_faces": 0,
+        "unmeasured": 0
+      },
+      "volume": 999.9999999999998,
+      "solid": 8702,
+      "cohesive": 1208,
+      "initial": 4.02368e-10,
+      "critical": {
+        "label": 8862,
+        "rank": 1,
+        "increment": 4.023676e-10,
+        "type": "COH3D6"
+      },
+      "cad_after": {
+        "min_edge": 0.12647337533818034,
+        "min_area": 0.1507635629137445,
+        "min_width": 0.34886976370867107,
+        "max_aspect": 8.681204737897025,
+        "unmeasured": 0,
+        "short_edges": 7,
+        "small_faces": 0,
+        "narrow_faces": 0,
+        "elongated_faces": 0,
+        "grains": 20,
+        "mean_shape": 0.805356160548637
+      },
+      "operations": [
+        {
+          "vertex": [
+            6.85730960269048,
+            5.121858174759643,
+            10.0
+          ],
+          "grains": [
+            6,
+            7,
+            12,
+            13
+          ],
+          "edges": 1
+        }
+      ]
+    },
+    {
+      "part": "Rectangle",
+      "method": "regularized",
+      "enabled": true,
+      "count": 20,
+      "min_edge": 0.2684390268963672,
+      "grains": 20,
+      "criteria": {
+        "mode": "Relative",
+        "edge": 10.0,
+        "area": 0.0,
+        "width": 0.0,
+        "aspect": 0.0,
+        "volume": 2.0,
+        "flatness": 5.0,
+        "passes": 3,
+        "repair": true
+      },
+      "before": {
+        "min_edge": 0.02617137562919683,
+        "min_area": null,
+        "min_width": null,
+        "max_aspect": null,
+        "unmeasured": 0,
+        "short_edges": 3,
+        "small_faces": 0,
+        "narrow_faces": 0,
+        "elongated_faces": 0,
+        "grains": 20,
+        "mean_shape": 0.635710480544582
+      },
+      "after": {
+        "min_edge": 0.2684390268963773,
+        "min_area": null,
+        "min_width": null,
+        "max_aspect": null,
+        "unmeasured": 0,
+        "short_edges": 0,
+        "small_faces": 0,
+        "narrow_faces": 0,
+        "elongated_faces": 0,
+        "grains": 20,
+        "mean_shape": 0.6421675157910227
+      },
+      "cad_limits": {
+        "edge": 0.22360679774997894,
+        "area": 0.0,
+        "width": 0.0,
+        "aspect": 0.0
+      },
+      "collapses": 0,
+      "max_change": 0.09181633043822135,
+      "repair": "nothing_to_clean",
+      "residuals": {
+        "short_edges": 0,
+        "small_faces": 0,
+        "narrow_faces": 0,
+        "elongated_faces": 0,
+        "unmeasured": 0
+      },
+      "cad_after": {
+        "min_edge": 0.2684390268963672,
+        "min_area": null,
+        "min_width": null,
+        "max_aspect": null,
+        "unmeasured": 0,
+        "short_edges": 0,
+        "small_faces": 0,
+        "narrow_faces": 0,
+        "elongated_faces": 0,
+        "grains": 20,
+        "mean_shape": 0.6421675157910226
+      },
+      "operations": []
+    },
+    {
+      "part": "Tube",
+      "method": "regularized",
+      "enabled": true,
+      "count": 20,
+      "min_edge": 0.11353030600050767,
+      "grains": 20,
+      "criteria": {
+        "mode": "Relative",
+        "edge": 10.0,
+        "area": 1.0,
+        "width": 5.0,
+        "aspect": 10.0,
+        "volume": 2.0,
+        "flatness": 5.0,
+        "passes": 3,
+        "repair": true
+      },
+      "before": {
+        "min_edge": 0.013668508772756386,
+        "min_area": 0.0008533812573348244,
+        "min_width": 0.025562651114628805,
+        "max_aspect": 16.820772445968128,
+        "unmeasured": 0,
+        "short_edges": 12,
+        "small_faces": 3,
+        "narrow_faces": 1,
+        "elongated_faces": 1,
+        "grains": 20,
+        "mean_shape": 0.8052908388348673
+      },
+      "after": {
+        "min_edge": 0.12651718700055348,
+        "min_area": 0.15086803306573238,
+        "min_width": 0.3489902898066028,
+        "max_aspect": 8.681216333708502,
+        "unmeasured": 0,
+        "short_edges": 7,
+        "small_faces": 0,
+        "narrow_faces": 0,
+        "elongated_faces": 0,
+        "grains": 20,
+        "mean_shape": 0.8053561605486372
+      },
+      "cad_limits": {
+        "edge": 0.3207104101913327,
+        "area": 0.10285516720509284,
+        "width": 0.16035520509566634,
+        "aspect": 10.0
+      },
+      "collapses": 1,
+      "max_change": 0.7098741804793085,
+      "repair": "no_safe_change",
+      "residuals": {
+        "short_edges": 6,
+        "small_faces": 0,
+        "narrow_faces": 0,
+        "elongated_faces": 0,
+        "unmeasured": 30
+      },
+      "volume": 659.7344572928688,
+      "cad_after": {
+        "min_edge": 0.11353030600050767,
+        "min_area": 0.14629447181950525,
+        "min_width": 0.34451859165576987,
+        "max_aspect": 8.676528875403049,
+        "unmeasured": 30,
+        "short_edges": 6,
+        "small_faces": 0,
+        "narrow_faces": 0,
+        "elongated_faces": 0,
+        "grains": 20,
+        "mean_shape": 0.7472404655963082
+      },
+      "operations": [
+        {
+          "vertex": [
+            1.8579529936099306,
+            0.12190038766964406,
+            10.001732050807568
+          ],
+          "grains": [
+            6,
+            7,
+            12,
+            13
+          ],
+          "edges": 1
+        }
+      ]
+    },
+    {
+      "part": "Step",
+      "method": "regularized",
+      "enabled": true,
+      "count": 20,
+      "min_edge": 0.12647337533764869,
+      "grains": 20,
+      "criteria": {
+        "mode": "Relative",
+        "edge": 10.0,
+        "area": 1.0,
+        "width": 5.0,
+        "aspect": 10.0,
+        "volume": 2.0,
+        "flatness": 5.0,
+        "passes": 3,
+        "repair": true
+      },
+      "before": {
+        "min_edge": 0.013663775502079834,
+        "min_area": 0.0008527903245318627,
+        "min_width": 0.025553799018983175,
+        "max_aspect": 16.82077244596785,
+        "unmeasured": 0,
+        "short_edges": 12,
+        "small_faces": 3,
+        "narrow_faces": 1,
+        "elongated_faces": 1,
+        "grains": 20,
+        "mean_shape": 0.8052908388348674
+      },
+      "after": {
+        "min_edge": 0.12647337533817962,
+        "min_area": 0.150763562913744,
+        "min_width": 0.3488694378882748,
+        "max_aspect": 8.681216333708374,
+        "unmeasured": 0,
+        "short_edges": 7,
+        "small_faces": 0,
+        "narrow_faces": 0,
+        "elongated_faces": 0,
+        "grains": 20,
+        "mean_shape": 0.8053561605486372
+      },
+      "cad_limits": {
+        "edge": 0.3684031498640386,
+        "area": 0.13572088082974532,
+        "width": 0.1842015749320193,
+        "aspect": 10.0
+      },
+      "collapses": 1,
+      "max_change": 0.7098741804794084,
+      "repair": "no_safe_change",
+      "residuals": {
+        "short_edges": 7,
+        "small_faces": 0,
+        "narrow_faces": 0,
+        "elongated_faces": 0,
+        "unmeasured": 0
+      },
+      "volume": 1000.0000000000236,
+      "cad_after": {
+        "min_edge": 0.12647337533764869,
+        "min_area": 0.1507635629135794,
+        "min_width": 0.34886976370867107,
+        "max_aspect": 8.681204737897023,
+        "unmeasured": 0,
+        "short_edges": 7,
+        "small_faces": 0,
+        "narrow_faces": 0,
+        "elongated_faces": 0,
+        "grains": 20,
+        "mean_shape": 0.805356160548637
+      },
+      "operations": [
+        {
+          "vertex": [
+            6.85730960269048,
+            5.121858174759643,
+            10.0
+          ],
+          "grains": [
+            6,
+            7,
+            12,
+            13
+          ],
+          "edges": 1
+        }
+      ]
+    },
+    {
+      "part": "Step",
+      "method": "regularized",
+      "enabled": true,
+      "count": 100,
+      "min_edge": 0.015184593266157112,
+      "grains": 100,
+      "criteria": {
+        "mode": "Relative",
+        "edge": 10.0,
+        "area": 1.0,
+        "width": 5.0,
+        "aspect": 10.0,
+        "volume": 2.0,
+        "flatness": 5.0,
+        "passes": 3,
+        "repair": true
+      },
+      "before": {
+        "min_edge": 0.0011025125925419768,
+        "min_area": 3.7487359518165858e-06,
+        "min_width": 0.0018501109232999197,
+        "max_aspect": 35.25058564630253,
+        "unmeasured": 0,
+        "short_edges": 122,
+        "small_faces": 36,
+        "narrow_faces": 23,
+        "elongated_faces": 3,
+        "grains": 100,
+        "mean_shape": 0.807990937787884
+      },
+      "after": {
+        "min_edge": 0.015184593265771897,
+        "min_area": 0.023867647121735582,
+        "min_width": 0.09470382740560403,
+        "max_aspect": 8.351006218046237,
+        "unmeasured": 0,
+        "short_edges": 58,
+        "small_faces": 4,
+        "narrow_faces": 1,
+        "elongated_faces": 0,
+        "grains": 100,
+        "mean_shape": 0.8088464229685632
+      },
+      "cad_limits": {
+        "edge": 0.2154434690031884,
+        "area": 0.046415888336127795,
+        "width": 0.1077217345015942,
+        "aspect": 10.0
+      },
+      "collapses": 2,
+      "max_change": 0.6630586441138009,
+      "repair": "no_safe_change",
+      "residuals": {
+        "short_edges": 58,
+        "small_faces": 4,
+        "narrow_faces": 1,
+        "elongated_faces": 0,
+        "unmeasured": 0
+      },
+      "volume": 999.9999999999886,
+      "cad_after": {
+        "min_edge": 0.015184593266157112,
+        "min_area": 0.023867647121666637,
+        "min_width": 0.09470421185286405,
+        "max_aspect": 8.350975413915204,
+        "unmeasured": 0,
+        "short_edges": 58,
+        "small_faces": 4,
+        "narrow_faces": 1,
+        "elongated_faces": 0,
+        "grains": 100,
+        "mean_shape": 0.8088464229685632
+      },
+      "operations": [
+        {
+          "vertex": [
+            0.0,
+            8.183409155020719,
+            3.298450678444242
+          ],
+          "grains": [
+            10,
+            65,
+            71,
+            93
+          ],
+          "edges": 1
+        },
+        {
+          "vertex": [
+            5.873767224606336,
+            0.0,
+            10.0
+          ],
+          "grains": [
+            7,
+            29,
+            46
+          ],
+          "edges": 1
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "seed": 42,
+    "engine": "External",
+    "side": 10.0,
+    "sphericity_3d": 0.8,
+    "legacy_face_quality_percent": 1.0,
+    "cube_mesh": {
+      "element": "C3D4",
+      "size": 1.0,
+      "deviation_factor": 0.1,
+      "min_size_factor": 0.1
+    },
+    "bulk_E": 30000.0,
+    "bulk_nu": 0.25,
+    "bulk_density": 2.6e-09,
+    "interface_stiffness": [
+      100000.0,
+      100000.0,
+      100000.0
+    ],
+    "interface_density": 2.6e-12,
+    "time_measure": "Abaqus/Explicit Data Check initial stable increment in model time units"
+  },
+  "version": "0.11.0",
+  "abaqus": "2024",
+  "test": "tests/abaqus_regularization.py"
+}
